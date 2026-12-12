@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Stramblr</title>
+  <style>
+    :root {
+      --bg: #ffffff; --fg: #1a1c24; --muted: #5a5f6e; --card: #f4f5f8;
+      --accent: #2f6fed; --border: #e2e5ec;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117; --fg: #e6e8ee; --muted: #9aa0b0; --card: #171a22;
+        --accent: #6ea0ff; --border: #262a35;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65; -webkit-text-size-adjust: 100%;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+    h1 { font-size: 1.9rem; margin: 0 0 4px; }
+    h2 { font-size: 1.2rem; margin: 34px 0 10px; }
+    p, li { color: var(--fg); }
+    .updated { color: var(--muted); font-size: 0.92rem; margin-top: 0; }
+    a { color: var(--accent); overflow-wrap: anywhere; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px 20px; margin: 22px 0;
+    }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+    code { background: var(--card); border: 1px solid var(--border); border-radius: 5px; padding: 1px 5px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Stramblr · Last updated 12 December 2026</p>
+
+    <p>This policy explains how Stramblr, the walking game for Android
+      (<code>com.pserrer.stramblr</code>) and iOS, handles your information.</p>
+
+    <div class="card">
+      <strong>In short.</strong> You can play on your own without an account.
+      Your phone keeps an encrypted record of the areas you explore. Map providers
+      can see which areas you load. If you share your map with a group, members
+      can see the squares you share. Stramblr has no ads, analytics or tracking SDKs.
+    </div>
+
+    <h2>When Stramblr uses your location</h2>
+    <p>Stramblr uses precise location to clear fog on the map, measure distance
+      and award discoveries. The app explains this before requesting permission.</p>
+    <ul>
+      <li>While the app is open, your position reveals nearby squares.</li>
+      <li>When you start a walk, location updates continue in the background,
+        including while your screen is locked. Android shows a notification
+        until you end the walk.</li>
+      <li>If you enable <em>Explore all day</em>, Stramblr also uses low-power
+        background location when the app is closed, even outside a walk.
+        This option is off by default and can run without a persistent notification.</li>
+    </ul>
+    <p>Background exploration requires background location permission. You can
+      end a walk, switch off all-day exploration in Settings or revoke location
+      access in your phone settings. Without location, new ground cannot be recorded.</p>
+
+    <h2>What your phone stores</h2>
+    <p>The encrypted game database contains revealed squares about 25 metres
+      across, the day you discovered them, daily totals, finds, your Spark and
+      journal. The phone’s secure keystore protects the database key. During a
+      walk the app keeps the last position to connect consecutive updates and
+      removes it when the walk ends. It does not keep a timestamped route.
+      Android system backup is disabled for Stramblr.</p>
+    <p>Optional reminders run locally. Anyone who can see your home screen
+      may see your Spark and progress in the widget. If you share a picture
+      of your card, your phone creates it and sends it to the app you choose.</p>
+
+    <h2>Maps and network requests</h2>
+    <p>Stramblr uses OpenStreetMap data. The tile service (by default
+      <a href="https://openfreemap.org/">OpenFreeMap</a>) receives your IP
+      address and requests for the areas you view. Those requests may reveal
+      your approximate location. An optional offline map loads tiles within
+      about 2 km of your current position. The map keeps tiles in a local cache.</p>
+    <p>When you zoom in, the game saves terrain, paths and neighbourhood names
+      in its encrypted database. Crossing an area in the background alone does
+      not trigger these map data downloads.</p>
+
+    <h2>Sharing a link</h2>
+    <p>Online features use a device token to identify this installation.
+      When you share a link, our server stores your Spark’s name, form and level,
+      distance, number of revealed squares, find count, best find and favourite
+      terrain. Anyone with the link can see the card and send a snack with an
+      optional first name. Pending snacks stay on the server until collected.
+      The card contains no coordinates or route.</p>
+
+    <h2>Accounts and groups</h2>
+    <p>To play together you can sign in with Google or Apple where available.
+      Our server verifies the sign-in token and stores a one-way hash of the
+      provider’s account identifier and an editable display name. It does not
+      store your account email or profile picture.</p>
+    <p>We store group names, memberships, roles, sharing preferences, group
+      progress and activity such as joining or feeding a Spark. Group members
+      can see your display name, shared activity and Spark details. We keep
+      blocks and reports to enforce your choices and investigate abuse.</p>
+    <p>If you share fog, your phone encrypts revealed squares before sending
+      them to our server. Only group members’ devices hold the keys to read
+      them. Members may infer places you visit. Squares from private walks
+      and privacy zones are excluded. Leaving the group or choosing
+      <em>Take back my shared fog</em> removes your shared fog from the server.
+      This cannot undo what others have already seen.</p>
+
+    <h2>Optional encrypted backup</h2>
+    <p>If you enable backup, your phone encrypts your game, including explored
+      areas, finds, journal, Spark and settings, before uploading it. Our server
+      keeps one encrypted backup per installation, separate from your account.
+      We cannot read it or recover your recovery code. Turning backup off deletes
+      the server copy. Backups expire after 400 days without a refresh.</p>
+
+    <h2>Notifications, updates and security</h2>
+    <ul>
+      <li>If you allow group notifications, we store your push token and
+        language. Expo forwards notifications through Google or Apple.
+        Messages may include friend or group names. You can disable notifications
+        in your phone settings.</li>
+      <li>Expo’s update service receives your IP address and app version when
+        the app checks for and downloads updates.</li>
+      <li>Our server processes IP addresses to handle requests and limit abuse.
+        Rate-limit counters are held in memory. In Android builds using Google
+        Play Integrity, Google processes app, licence and device information
+        and receives a cryptographic digest of each API request. Our server
+        sends the resulting token to Google for verification. See
+        <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</li>
+    </ul>
+
+    <h2>Deleting your information</h2>
+    <ul>
+      <li>In Settings, choose <em>Delete my shared card</em> to remove the
+        device token, card and pending snacks from the server.</li>
+      <li>In Together, open Account and choose <em>Delete account</em> to
+        remove your account, memberships, shared fog, friend-facing Spark,
+        snacks and push token. For Apple accounts we also request revocation
+        of the app’s access.</li>
+      <li>To remove a separate backup, turn off backup before uninstalling.
+        Uninstalling removes the local game from your phone. It does not
+        submit an account deletion request.</li>
+    </ul>
+    <p>Without the app, request account deletion by emailing
+      <a href="mailto:playstore@serrer.de?subject=Stramblr%20account%20deletion">playstore@serrer.de</a>.
+      Mention Stramblr and your display name. We may need to verify account
+      ownership. Never send a password or recovery code.</p>
+
+    <h2>Privacy questions and changes</h2>
+    <p>To ask about your data or request access, correction or deletion, email
+      <a href="mailto:playstore@serrer.de">playstore@serrer.de</a>.
+      Updates to this policy will appear here with a new date.</p>
+
+    <footer>© 2026 Stramblr. This policy applies to the Stramblr app.</footer>
+  </main>
+</body>
+</html>
