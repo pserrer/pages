@@ -10,6 +10,7 @@ Public pages served by GitHub Pages from `docs/` (deployed by
 | Inboki — privacy policy | https://pserrer.github.io/pages/inboki/privacy.html |
 | BRI Tracker — privacy policy | https://pserrer.github.io/pages/bri/privacy.html |
 | Nearstead — privacy policy | https://pserrer.github.io/pages/nearstead/privacy.html |
+| Stramblr — privacy policy | https://pserrer.github.io/pages/stramblr/privacy.html |
 
 The Yours, policy is rendered from `src/lib/privacy-policy.ts` in
 `pserrer/mail`, which is the binding text the app shows in Settings. When that
@@ -20,3 +21,6 @@ The Inboki policy is rendered the same way from `src/lib/privacy-policy.ts` in
 
 The Nearstead policy follows `PRIVACY.md` and the app’s data handling in
 `pserrer/nearstead`. Update `docs/nearstead/privacy.html` when either changes.
+
+The Stramblr policy follows `PRIVACY.md` and the app’s data handling in
+`pserrer/stramblr`. Update `docs/stramblr/privacy.html` when either changes.
