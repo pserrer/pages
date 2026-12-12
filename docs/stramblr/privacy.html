@@ -40,7 +40,7 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Stramblr · Last updated 12 December 2026</p>
+    <p class="updated">Stramblr · Last updated 13 December 2026</p>
 
     <p>This policy explains how Stramblr, the walking game for Android
       (<code>com.pserrer.stramblr</code>) and iOS, handles your information.</p>
@@ -122,17 +122,22 @@
 
     <h2>Notifications, updates and security</h2>
     <ul>
-      <li>If you allow group notifications, we store your push token and
-        language. Expo forwards notifications through Google or Apple.
-        Messages may include friend or group names. You can disable notifications
-        in your phone settings.</li>
+      <li>If you enable Android group news, we store your device’s push token
+        and language. Our server sends the token, message and in-app link directly
+        to Google Firebase Cloud Messaging for delivery. Messages may include
+        friend or group names. Turning off group news in the app, signing out or
+        deleting your account removes the corresponding push registration.</li>
       <li>Expo’s update service receives your IP address and app version when
         the app checks for and downloads updates.</li>
       <li>Our server processes IP addresses to handle requests and limit abuse.
         Rate-limit counters are held in memory. In Android builds using Google
         Play Integrity, Google processes app, licence and device information
-        and receives a cryptographic digest of each API request. Our server
-        sends the resulting token to Google for verification. See
+        and receives a cryptographic digest when you register a device,
+        open a session or perform sensitive actions such as signing in or
+        backing up your game. Our server verifies the token with Google and
+        keeps a hash of the installation’s public key with the device record.
+        The private key stays in Android Keystore. Short-lived sessions and
+        one-use request identifiers help prevent replay. See
         <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</li>
     </ul>
 
