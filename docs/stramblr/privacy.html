@@ -88,6 +88,10 @@
       journal. The phone’s secure keystore protects the database key. During a
       walk the app keeps the last position to connect consecutive updates and
       removes it when the walk ends. It does not keep a timestamped route.
+      The start time and running totals are stored until you stop. Your best
+      area for a single walk stays on this device. These counters are excluded
+      from library backups. A walk recap image omits routes, locations,
+      account details and community participation.
       Android system backup is disabled for Stramblr.</p>
     <p>Optional reminders run locally. Anyone who can see your home screen
       may see your Spark and progress in the widget. If you share a picture
@@ -136,6 +140,11 @@
       local database stores event counters and, for discovery goals, unordered
       references to qualifying squares. These are outside backups and cleared on
       withdrawal, sign-out or the next successful refresh after expiry.</p>
+    <p>To show your last confirmed contribution at the end, the phone separately
+      keeps up to two confirmed totals with account and event IDs outside backups.
+      These are cleared on sign-out, withdrawal or the next successful refresh
+      seven days after the scheduled end. Signed-in players can see the most
+      recent final group result for up to seven days.</p>
     <p>While the app is open and online, it automatically sends your cumulative
       amount for the selected goal (metres, new squares, forest or water squares,
       walks or morning walks). The server associates it with your account, event,
