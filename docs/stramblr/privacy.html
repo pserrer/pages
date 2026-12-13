@@ -130,19 +130,24 @@
       This cannot undo what others have already seen.</p>
 
     <h2>Optional Global Challenge</h2>
-    <p>Viewing a challenge does not enter you. Your phone checks whether you
-      discovered new ground outside privacy zones on a non-private walk.
-      Only if you confirm a contribution does our server record participation.
-      It stores your account ID, the challenge identifier and its time window
-      to count you once and let you withdraw. This reveals that you chose to
-      contribute. We do not receive your location, route, explored squares
-      or walk times for this feature.</p>
-    <p>Other players see a combined map. Each group of five participating
-      accounts reveals up to 125 symbolic squares unrelated to anyone’s route.
-      We do not publish participant names. While the challenge is running,
-      choose <em>Withdraw contribution</em> in Global to delete your entry and
-      recalculate progress. Deleting your account also deletes the entry.
-      The server removes expired entries during its next hourly cleanup.</p>
+    <p>Viewing a challenge does not enter you. Once the app loads an event,
+      it checks discoveries on your phone during walks, including background
+      walks. It excludes private walks and privacy zones. The encrypted local
+      database keeps references to qualifying squares for the event. These
+      references are excluded from backups.</p>
+    <p>If you confirm, our server records your account ID, the challenge ID,
+      its time window and your score of one to five points. This lets you
+      contribute once per account and update or withdraw your contribution.
+      Each increase requires confirmation. Your score may indicate roughly
+      how much you explored. We do not receive locations, routes, explored
+      squares or walk times for this feature.</p>
+    <p>Other players see a symbolic map based on combined scores once at least
+      five accounts participate. We do not publish participant names. Choose
+      <em>Withdraw contribution</em> in Global or <em>Withdraw all challenge
+      contributions</em> in Settings, even after an event is replaced. Withdrawal
+      deletes the corresponding entries and recalculates progress. Deleting
+      your account removes all entries. The server removes expired entries
+      during its next hourly cleanup.</p>
 
     <h2>Optional encrypted backup</h2>
     <p>If you enable backup, your phone encrypts your game, including explored
