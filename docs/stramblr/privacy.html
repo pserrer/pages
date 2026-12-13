@@ -40,7 +40,7 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Stramblr · Last updated 12 December 2026</p>
+    <p class="updated">Stramblr · Last updated 13 December 2026</p>
 
     <p>This policy explains how Stramblr, the walking game for Android
       (<code>com.pserrer.stramblr</code>) and iOS, handles your information.</p>
@@ -49,7 +49,9 @@
       <strong>In short.</strong> You can play on your own without an account.
       Your phone keeps an encrypted record of the areas you explore. Map providers
       can see which areas you load. If you share your map with a group, members
-      can see the squares you share. Stramblr has no ads, analytics or tracking SDKs.
+      can see the squares you share. Stramblr has no ads and uses no analytics
+      or tracking SDKs. We use daily totals to monitor reliability and
+      understand how often people use online features.
     </div>
 
     <h2>When Stramblr uses your location</h2>
@@ -95,6 +97,8 @@
       distance, number of revealed squares, find count, best find and favourite
       terrain. Anyone with the link can see the card and send a snack with an
       optional first name. Pending snacks stay on the server until collected.
+      We remove collected snack records during routine cleanup once they are
+      more than 30 days old.
       The card contains no coordinates or route.</p>
 
     <h2>Accounts and groups</h2>
@@ -122,19 +126,56 @@
 
     <h2>Notifications, updates and security</h2>
     <ul>
-      <li>If you allow group notifications, we store your push token and
-        language. Expo forwards notifications through Google or Apple.
-        Messages may include friend or group names. You can disable notifications
-        in your phone settings.</li>
+      <li>If you enable group notifications on Android, our server stores
+        your push token and language. We send the token, message and in-app
+        link directly to Google’s Firebase Cloud Messaging (FCM) for delivery.
+        Messages may include a friend’s name or a group name. You can turn
+        notifications off in your phone settings. We remove the token from
+        our server when you sign out or when FCM reports it as unregistered.
+        See <a href="https://firebase.google.com/support/privacy">Firebase’s
+        privacy information</a>.</li>
       <li>Expo’s update service receives your IP address and app version when
         the app checks for and downloads updates.</li>
       <li>Our server processes IP addresses to handle requests and limit abuse.
-        Rate-limit counters are held in memory. In Android builds using Google
-        Play Integrity, Google processes app, licence and device information
-        and receives a cryptographic digest of each API request. Our server
-        sends the resulting token to Google for verification. See
+        It keeps temporary request counters in memory by IP address, device
+        and account.</li>
+      <li>On Android, Google Play Integrity helps verify the app, its licence
+        and the device when you register a device, start a session or perform
+        sensitive actions such as signing in or accessing a backup. Google
+        receives a cryptographic digest of the request. Our server sends the
+        resulting token to Google for verification. See
         <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</li>
+      <li>To prevent someone from reusing a signed request, the server checks
+        a device signature and a single-use value. It stores a hash of the
+        device’s public signing key with the device record. Sessions last up
+        to ten minutes. The private signing key stays on your device.</li>
     </ul>
+
+    <h2>Server statistics</h2>
+    <p>Our server compiles daily totals from requests it already handles.
+      The app sends no extra events for these statistics. We use them for
+      two purposes.</p>
+    <ul>
+      <li><strong>Reliability and security.</strong> To spot outages, slowdowns
+        and abuse, we measure request volumes, response times, database
+        performance, server errors, access denials, rate limits, Play Integrity
+        checks and whether FCM accepted our messages.</li>
+      <li><strong>Feature use.</strong> We count device registrations, account
+        creations and deletions, new groups, invitations, snacks, shared cards, group XP,
+        backup uploads and backup downloads. This helps us decide which
+        features to improve. We also review current totals for registered
+        devices, accounts, groups, shared cards and backups, and the average
+        group size.</li>
+    </ul>
+    <p>Each daily record contains only the UTC date, the name of the measure
+      and a number. We keep these records for 90 days. They contain no IP
+      addresses, account or device identifiers, names, locations, message
+      content or individual event times. Deleting your account does not
+      change past totals because we cannot separate your contribution.</p>
+    <p>In reports, we display feature counts below five as “fewer than five”.
+      The daily records retain the exact counts. When few people use
+      a feature, even a total may reveal something about their activity to
+      someone who already knows who used it.</p>
 
     <h2>Deleting your information</h2>
     <ul>
