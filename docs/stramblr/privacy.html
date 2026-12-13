@@ -129,27 +129,30 @@
       <em>Take back my shared fog</em> removes your shared fog from the server.
       This cannot undo what others have already seen.</p>
 
-    <h2>Optional Global Challenge</h2>
-    <p>Viewing a challenge does not enter you. Once the app loads an event,
-      it checks discoveries on your phone during walks, including background
-      walks. It excludes private walks and privacy zones. The encrypted local
-      database keeps references to qualifying squares for the event. These
-      references are excluded from backups.</p>
-    <p>If you confirm, our server records your account ID, the challenge ID,
-      its time window and your score of one to five points. This lets you
-      contribute once per account and update or withdraw your contribution.
-      Each increase requires confirmation. Your score may indicate roughly
-      how much you explored. We do not receive locations, routes, explored
-      squares or walk times for this feature.</p>
-    <p>Other players see a symbolic map based on combined scores once at least
-      five accounts participate. We do not publish participant names. Choose
-      <em>Withdraw contribution</em> in Global or <em>Withdraw all challenge
-      contributions</em> in Settings, even after an event is replaced. Withdrawal
-      deletes the corresponding entries and recalculates progress. Deleting
-      your account removes all entries. Ending an event removes individual
-      entries. Scheduled expirations are processed during hourly cleanup.
-      The archive retains aggregate progress and participant counts without
-      account identifiers until the event is deleted.</p>
+    <h2>Optional community events</h2>
+    <p>Joining an event in Together is optional. Only after you join does this
+      phone count eligible activity during active walks, including in the
+      background. Private walks and privacy zones are excluded. The encrypted
+      local database stores event counters and, for discovery goals, unordered
+      references to qualifying squares. These are outside backups and cleared on
+      withdrawal, sign-out or the next successful refresh after expiry.</p>
+    <p>While the app is open and online, it automatically sends your cumulative
+      amount for the selected goal (metres, new squares, forest or water squares,
+      walks or morning walks). The server associates it with your account, event,
+      participation identifier and event window to count progress and handle
+      retries and withdrawals. No coordinates, routes, square identifiers or
+      individual walk times are sent for events. The amount, goal and timing of
+      changes can reveal activity. Signed-in players see the total and participant
+      count without names. In small groups they may infer individual
+      contributions.</p>
+    <p>Use Withdraw contribution in Together or Withdraw all challenge
+      contributions in Settings to stop counting and delete participation entries.
+      Server removal requires a connection. This recalculates the total but cannot
+      undo what others saw. Ending an event or hourly expiry cleanup removes
+      personal entries. The archive retains totals and participant counts without
+      account IDs until event deletion. If the goal is met, contributors receive a
+      badge. We keep only the badge type with the account for the collection.
+      Deleting your account removes participation and badges.</p>
 
     <h2>Optional encrypted backup</h2>
     <p>If you enable backup, your phone encrypts your game, including explored
