@@ -40,7 +40,7 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Stramblr · Last updated 13 December 2026</p>
+    <p class="updated">Stramblr · Last updated 14 December 2026</p>
 
     <p>This policy explains how Stramblr, the walking game for Android
       (<code>com.pserrer.stramblr</code>) and iOS, handles your information.</p>
@@ -49,7 +49,7 @@
       <strong>In short.</strong> You can play on your own without an account.
       Your phone keeps an encrypted record of the areas you explore. Map providers
       can see which areas you load. If you share your map with a group, members
-      can see the squares you share. Stramblr has no ads and uses no analytics
+      can see the squares you share. You can also approve individual areas for permanent publication on the community map. Stramblr has no ads and uses no analytics
       or tracking SDKs. We use daily totals to monitor reliability and
       understand how often people use online features.
     </div>
@@ -88,6 +88,10 @@
       journal. The phone’s secure keystore protects the database key. During a
       walk the app keeps the last position to connect consecutive updates and
       removes it when the walk ends. It does not keep a timestamped route.
+      The start time and running totals are stored until you stop. Your best
+      area for a single walk stays on this device. These counters are excluded
+      from library backups. A walk recap image omits routes, locations,
+      account details and community participation.
       Android system backup is disabled for Stramblr.</p>
     <p>Optional reminders run locally. Anyone who can see your home screen
       may see your Spark and progress in the widget. If you share a picture
@@ -128,6 +132,41 @@
       and privacy zones are excluded. Leaving the group or choosing
       <em>Take back my shared fog</em> removes your shared fog from the server.
       This cannot undo what others have already seen.</p>
+
+    <h2>Optional permanent community map</h2>
+    <p>Participation is off by default. If you opt in, only walks you explicitly start in shared mode count, including while the app runs in the background. We do not import Android activity history, passive exploration, old walks or private walks. Your phone temporarily records coarse start and end squares and an unordered set of candidates. When you finish it clears these and proposes at most one random square about 250 metres across, excluding the area within 500 metres of the recorded endpoints and an extra 250 metres around privacy zones.</p>
+    <p>You review each square before sharing. Our API checks your account and Play Integrity and signs a blinded request that conceals the square. For abuse prevention it keeps the latest day and permit count per account until replaced or the account is deleted. After a random delay of 24–72 hours, a foreground sync can send the encrypted contribution via our relay. The relay sees your IP address. The separate map service receives the square without your account, original IP, route or walk time. Timing, network records or knowledge of the area may still identify you.</p>
+    <p>Even a single contribution can become visible to all signed-in players at the next weekly release after receipt. The map service stores the square and release week until publication, then keeps the square and its position in the publication sequence permanently. We show weekly totals. A comparison of releases can reveal when an area was added. Restricted database backups may include pending squares. You can discard unsent contributions or stop participation to clear the local queue. Your phone remembers sent squares to prevent repeats and show a count on this device. It caches the public map and marks new squares for a one-time animation. Once transmitted, a square cannot be individually withdrawn, even if you delete your account.</p>
+
+    <h2>Optional community events</h2>
+    <p>Joining an event in Together is optional. Only after you join does this
+      phone count eligible activity during active walks, including in the
+      background. Private walks and privacy zones are excluded. The encrypted
+      local database stores event counters and, for discovery goals, unordered
+      references to qualifying squares. These are outside backups and cleared on
+      withdrawal, sign-out or the next successful refresh after expiry.</p>
+    <p>To show your last confirmed contribution at the end, the phone separately
+      keeps up to two confirmed totals with account and event IDs outside backups.
+      These are cleared on sign-out, withdrawal or the next successful refresh
+      seven days after the scheduled end. Signed-in players can see the most
+      recent final group result for up to seven days.</p>
+    <p>While the app is open and online, it automatically sends your cumulative
+      amount for the selected goal (metres, new squares, forest or water squares,
+      walks or morning walks). The server associates it with your account, event,
+      participation identifier and event window to count progress and handle
+      retries and withdrawals. No coordinates, routes, square identifiers or
+      individual walk times are sent for events. The amount, goal and timing of
+      changes can reveal activity. Signed-in players see the total and participant
+      count without names. In small groups they may infer individual
+      contributions.</p>
+    <p>Use Withdraw contribution in Together or Withdraw all challenge
+      contributions in Settings to stop counting and delete participation entries.
+      Server removal requires a connection. This recalculates the total but cannot
+      undo what others saw. Ending an event or hourly expiry cleanup removes
+      personal entries. The archive retains totals and participant counts without
+      account IDs until event deletion. If the goal is met, contributors receive a
+      badge. We keep only the badge type with the account for the collection.
+      Deleting your account removes participation and badges.</p>
 
     <h2>Optional encrypted backup</h2>
     <p>If you enable backup, your phone encrypts your game, including explored
