@@ -5,6 +5,7 @@ Public pages served by GitHub Pages from `docs/` (deployed by
 
 | Page | URL |
 | --- | --- |
+| Imprint for all apps (German, English) | https://pserrer.github.io/pages/imprint.html |
 | Owsley's Odyssey — privacy policy | https://pserrer.github.io/pages/privacy.html |
 | Yours, — privacy policy | https://pserrer.github.io/pages/yours/privacy.html |
 | Inboki — privacy policy | https://pserrer.github.io/pages/inboki/privacy.html |
@@ -24,3 +25,7 @@ The Nearstead policy follows `PRIVACY.md` and the app’s data handling in
 
 The Stramblr policy follows `PRIVACY.md` and the app’s data handling in
 `pserrer/stramblr`. Update `docs/stramblr/privacy.html` when either changes.
+
+Every policy links to the imprint in its footer; a new app is added to the list in
+`docs/imprint.html`. The Strambler homepage and the app link to it as well, so keep
+its address stable.
