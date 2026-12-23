@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impressum / Imprint — Philipp Serrer</title>
+  <style>
+    :root {
+      --bg: #ffffff; --fg: #1a1c24; --muted: #5a5f6e; --card: #f4f5f8;
+      --accent: #2f6fed; --border: #e2e5ec;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117; --fg: #e6e8ee; --muted: #9aa0b0; --card: #171a22;
+        --accent: #6ea0ff; --border: #262a35;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65; -webkit-text-size-adjust: 100%;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+    h1 { font-size: 1.9rem; margin: 0 0 4px; }
+    h2 { font-size: 1.2rem; margin: 34px 0 10px; }
+    p, li { color: var(--fg); }
+    .updated { color: var(--muted); font-size: 0.92rem; margin-top: 0; }
+    a { color: var(--accent); overflow-wrap: anywhere; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px 20px; margin: 22px 0;
+    }
+    address { font-style: normal; }
+    section + section { margin-top: 56px; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+    code { background: var(--card); border: 1px solid var(--border); border-radius: 5px; padding: 1px 5px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <h1>Impressum</h1>
+      <p class="updated">Angaben gemäß § 5 DDG · <a href="#imprint" lang="en" hreflang="en">English</a></p>
+
+      <address class="card">
+        <strong>Philipp Serrer</strong><br>
+        St. Urbanstraße 24<br>
+        77704 Oberkirch<br>
+        Deutschland
+      </address>
+
+      <h2>Kontakt</h2>
+      <p>E-Mail: <a href="mailto:playstore@serrer.de">playstore@serrer.de</a></p>
+
+      <h2>Geltungsbereich</h2>
+      <p>Dieses Impressum gilt für die Apps Strambler, Nearstead, Inboki, Yours,
+        BRI Tracker und Owsley’s Odyssey sowie für ihre Webseiten.</p>
+    </section>
+
+    <section id="imprint" lang="en">
+      <h1>Imprint</h1>
+      <p class="updated">Information in accordance with section 5 of the German Digital Services Act (DDG)</p>
+
+      <address class="card">
+        <strong>Philipp Serrer</strong><br>
+        St. Urbanstraße 24<br>
+        77704 Oberkirch<br>
+        Germany
+      </address>
+
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:playstore@serrer.de">playstore@serrer.de</a></p>
+
+      <h2>Scope</h2>
+      <p>This imprint applies to the apps Strambler, Nearstead, Inboki, Yours,
+        BRI Tracker and Owsley’s Odyssey, and to their websites.</p>
+    </section>
+  </main>
+</body>
+</html>
