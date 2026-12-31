@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Atlas</title>
+  <style>
+    :root {
+      --bg: #ffffff; --fg: #1a1c24; --muted: #5a5f6e; --card: #f4f5f8;
+      --accent: #2f6fed; --border: #e2e5ec;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117; --fg: #e6e8ee; --muted: #9aa0b0; --card: #171a22;
+        --accent: #6ea0ff; --border: #262a35;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65; -webkit-text-size-adjust: 100%;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+    h1 { font-size: 1.9rem; margin: 0 0 4px; }
+    h2 { font-size: 1.2rem; margin: 34px 0 10px; }
+    p, li { color: var(--fg); }
+    .updated { color: var(--muted); font-size: 0.92rem; margin-top: 0; }
+    a { color: var(--accent); overflow-wrap: anywhere; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px 20px; margin: 22px 0;
+    }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+    code { background: var(--card); border: 1px solid var(--border); border-radius: 5px; padding: 1px 5px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Atlas · Last updated 31 December 2026</p>
+
+    <p>
+      This policy describes how <strong>Atlas</strong>, the Android app with
+      package name <code>com.pserrer.atlas</code>, handles information.
+    </p>
+
+    <div class="card">
+      <strong>In short.</strong> Your places, photos, notes and documents are
+      kept on your phone. Atlas has no account and no server of ours: we never
+      receive your library or anything about how you use the app. There are no
+      ads and no tracking, and we do not sell data. Your library leaves the
+      phone only through Android’s backup, or when you sync, back up or share
+      it. The other online services are described below.
+    </div>
+
+    <h2>What stays on your phone</h2>
+    <ul>
+      <li><strong>Your library.</strong> Places, things, pins, floor plans,
+        measurements, notes, logs, purchase details, loans, labels, recent
+        searches and settings are kept in a database in the app’s own storage.
+        Photos and documents you add are copied there too.</li>
+      <li><strong>What Atlas reads from photos.</strong> Text, nameplates,
+        barcodes, QR codes and what a photo shows are recognised on the phone
+        with Google’s ML Kit. If a photo you pick from the gallery says where it
+        was taken, Atlas can offer that as the location of a place; it is saved
+        only if you accept it.</li>
+      <li><strong>On-device AI.</strong> On phones that support it, and once its
+        model is on the phone, Gemini Nano (through Android AICore) can describe
+        a photo, translate a word and suggest other words for a search. Your
+        photos and words are processed on the phone. You can start the model’s
+        download in Settings.</li>
+      <li><strong>Location.</strong> Atlas asks for it only when you set a place
+        to where you are now. After that, it checks the phone’s location when
+        you open the app, to tell which of your places you are in. It never does
+        so in the background. The coordinates of a place are saved in your
+        library; where you have been is not recorded.</li>
+      <li><strong>Contacts.</strong> If you allow it for lending, Atlas reads
+        names, phone numbers and email addresses to suggest a person and to help
+        you reach them. It saves the name and a reference to the contact with
+        the loan, not the number or email address, and never changes your
+        contacts.</li>
+      <li><strong>Voice.</strong> You can say what goes into a box. This uses
+        Android’s on-device speech recognition and is offered only where the
+        phone supports it. Atlas does not keep the recording.</li>
+      <li><strong>Reminders and widgets.</strong> Both are made on the phone.
+        They can show names from your library outside the app, even when the app
+        lock is on.</li>
+      <li><strong>App lock.</strong> Android checks your fingerprint, face or
+        screen lock. Atlas only learns whether it succeeded.</li>
+    </ul>
+
+    <h2>Backup, sync and sharing</h2>
+    <ul>
+      <li><strong>Android’s backup.</strong> If backup is turned on in your
+        phone’s settings, Android can copy Atlas’s database, photos and
+        documents to your Google account, and to a new phone when you set one
+        up. You can turn this off in Android’s settings.</li>
+      <li><strong>Sync to your own storage.</strong> If you set it up, Atlas
+        sends your library to the WebDAV server or folder you chose, about once
+        a day when you open the app and whenever you ask. Its contents are
+        encrypted with your passphrase before they leave the phone. The server
+        sees your user name, password and IP address. An address starting with
+        <code>http</code> is accepted only inside a home network; your user name
+        and password are then not encrypted on the way. The sync key and
+        password are kept in Android’s secure storage.</li>
+      <li><strong>Sync between your household’s phones.</strong> Phones you pair
+        exchange the whole library directly over your Wi-Fi, encrypted, while
+        Atlas is open on both. You can also send it as an encrypted file.
+        Everyone you pair with can see and change everything in the library. The
+        saved coordinates of places and references to contacts are left out.
+        Documents may contain details of their own, such as where they were
+        made.</li>
+      <li><strong>Backup files, tables, PDFs and shared items.</strong> These go
+        where you save or send them. A backup file is encrypted only if you give
+        it a passphrase; tables and PDFs are not encrypted.</li>
+    </ul>
+    <p>
+      We do not receive any of this. A storage service or app you choose handles
+      it under its own privacy policy.
+    </p>
+
+    <h2>When Atlas uses online services</h2>
+    <ul>
+      <li><strong>App updates.</strong> Atlas checks Expo Application Services
+        (EAS Update) for updates and downloads them. The service receives
+        technical information such as the app version, the platform, a random
+        installation identifier and your IP address, and nothing from your
+        library. See <a href="https://expo.dev/privacy">Expo’s privacy
+        policy</a>.</li>
+      <li><strong>Google ML Kit.</strong> Your photos and the text in them are
+        not sent to Google. ML Kit does send Google technical data about its own
+        use, for diagnostics and usage analytics: for example the phone’s model
+        and Android version, the app’s name and version, identifiers for the
+        installation or device, speed, the size of what was processed, and error
+        codes. It may also fetch fixes and updated models. See
+        <a href="https://developers.google.com/ml-kit/android-data-disclosure">what
+        ML Kit collects</a> and <a href="https://policies.google.com/privacy">Google’s
+        privacy policy</a>.</li>
+      <li><strong>Atlas Plus.</strong> Google Play handles the purchase and your
+        payment details with your Google account. Atlas asks Google Play for the
+        price and whether you own Plus, and keeps that answer on your phone.
+        Nothing from your library is sent.</li>
+      <li><strong>Opening another app.</strong> When you ask for the way to a
+        place, call or message someone, or open a document or link, Atlas passes
+        what is needed to the app you use for it. For directions, that is the
+        place’s name and coordinates.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Camera:</strong> to take photos and to scan labels, barcodes
+        and nameplates.</li>
+      <li><strong>Microphone:</strong> only while you say what is in a box.</li>
+      <li><strong>Location:</strong> only while you use the app, for the places
+        you gave a location.</li>
+      <li><strong>Contacts:</strong> to read them for lending.</li>
+      <li><strong>Notifications:</strong> for reminders.</li>
+      <li><strong>NFC:</strong> to write labels onto stickers and open them.</li>
+      <li><strong>Internet and local network:</strong> for the services and sync
+        described above.</li>
+    </ul>
+    <p>
+      Location, contacts, microphone and notifications are optional. You can
+      withdraw any of them in Android’s settings, and the rest of Atlas keeps
+      working.
+    </p>
+
+    <h2>Deleting your data</h2>
+    <p>
+      What you delete goes to the bin, where you can restore it for 30 days.
+      After that, Atlas removes it the next time you open the app. If you sync
+      with other phones, earlier versions of entries can stay in the history on
+      your phone. After you restore a backup, Atlas keeps a copy of the library
+      it replaced, so you can undo the restore.
+    </p>
+    <p>
+      Clearing the app’s storage or uninstalling Atlas deletes everything it
+      stored on the phone. Copies in Android’s backup, on your own storage, on
+      paired phones or in files you saved are not deleted with it; you can delete
+      them where they are.
+    </p>
+
+    <h2>Children</h2>
+    <p>Atlas is not directed at children under 13.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>Updates to this policy will appear on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>
+      For privacy questions about Atlas, email
+      <a href="mailto:playstore@serrer.de">playstore@serrer.de</a>. If you write
+      to us, we use your message only to reply and to fix the problem, and delete
+      it when it is no longer needed.
+    </p>
+
+    <footer>© 2026 Atlas. This policy applies to the Atlas app.<br>
+      Responsible: Philipp Serrer · <a href="../imprint.html">Imprint / Impressum</a>
+    </footer>
+  </main>
+</body>
+</html>
