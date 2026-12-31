@@ -97,6 +97,11 @@
       <li>if your family has Plus, until when, and a hash of the purchase</li>
     </ul>
     <p>
+      So that nothing is lost when a machine fails, we copy the server’s database
+      once a day. Each copy is overwritten after 14 days. The contents are
+      encrypted in the copies just as they are on the server.
+    </p>
+    <p>
       It does not learn names, or whether something is a birthday or a shopping
       item. While it answers a phone it sees that phone’s IP address; this is
       held in memory for about a minute to fend off floods of requests and is not
@@ -108,12 +113,33 @@
       server that works (Art. 6(1)(f) GDPR).
     </p>
 
+    <h2>Reports when the app breaks</h2>
+    <p>
+      The app reports errors to us only if you allow it: for good under <em>Your
+      family</em>, where it is off at first, or once, on the page that appears
+      when something breaks. A report contains the kind of error, the places in
+      the app’s code where it happened, the app’s version and the version of
+      Android. It does not contain the error’s message, anything your family
+      wrote, or which phone or family it comes from. It goes to our own server,
+      where equal reports are only counted, and is deleted 90 days after the error
+      was last reported. We process it with your consent (Art. 6(1)(a) GDPR), which
+      you can withdraw at any time by turning the reports off. As we cannot tell
+      whose a report is, we cannot pick out ones already sent.
+    </p>
+
     <h2>Google and other services</h2>
     <ul>
       <li><strong>Push.</strong> To wake a phone when there is something new, the
         server sends an empty push through Google’s Firebase Cloud Messaging.
         Google learns that a phone was woken, not why. Firebase uses an
         identifier for the installation.</li>
+      <li><strong>Updates.</strong> To bring fixes quickly, the app asks the
+        service Expo (650 Industries, Inc., USA) whether there is a newer version
+        of it. Expo receives the phone’s IP address, a random number for the
+        installation, the app’s version and the kind of system, and nothing about
+        your family. We use it because of our legitimate interest in an app that
+        works and is secure (Art. 6(1)(f) GDPR). See
+        <a href="https://expo.dev/privacy">Expo’s privacy policy</a>.</li>
       <li><strong>ML Kit and Gemini Nano.</strong> Your pictures and texts are not
         sent to Google. Google’s libraries can send Google technical data about
         their own use, for example the phone’s model, the app’s version, an
@@ -155,9 +181,12 @@
 
     <h2>Deleting your data</h2>
     <ul>
-      <li><strong>In the app.</strong> What you delete disappears from all phones
-        of the family. Earlier encrypted versions stay on our server until the
-        family is deleted.</li>
+      <li><strong>In the app.</strong> What you delete disappears from what
+        the phones of the family show. An encrypted copy can stay on our server
+        until the family is deleted, so that a phone that was away learns of the
+        change. Earlier versions are cleared out from time to time. A photo that
+        nothing shows any more is removed from the server after about a month by
+        the phone that added it.</li>
       <li><strong>Leaving.</strong> <em>Your family → Leave on this phone</em>
         deletes everything the app stored on that phone. When the last phone
         leaves, the server deletes the family with all its encrypted contents.
@@ -167,6 +196,8 @@
         for in 400 days is deleted from the server. Uninstalling the app deletes
         what is on the phone, but does not tell the server; leave first if you
         want everything gone at once.</li>
+      <li><strong>Copies.</strong> What is deleted on the server is gone from our
+        backup copies 14 days later.</li>
     </ul>
     <p>
       Because there is no account and we cannot read anything, we cannot find
