@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Family</title>
+  <style>
+    :root {
+      --bg: #ffffff; --fg: #1a1c24; --muted: #5a5f6e; --card: #f4f5f8;
+      --accent: #15171c; --border: #e2e5ec;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117; --fg: #e6e8ee; --muted: #9aa0b0; --card: #171a22;
+        --accent: #f1f1ee; --border: #262a35;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65; -webkit-text-size-adjust: 100%;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+    h1 { font-size: 1.9rem; margin: 0 0 4px; }
+    h2 { font-size: 1.2rem; margin: 34px 0 10px; }
+    p, li { color: var(--fg); }
+    .updated { color: var(--muted); font-size: 0.92rem; margin-top: 0; }
+    a { color: var(--accent); overflow-wrap: anywhere; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px 20px; margin: 22px 0;
+    }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+    code { background: var(--card); border: 1px solid var(--border); border-radius: 5px; padding: 1px 5px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Family · Last updated 31 December 2026</p>
+
+    <p>
+      This policy describes how <strong>Family</strong>, the Android app with
+      package name <code>com.pserrer.family</code>, and its server at
+      <code>family.slixe.de</code> handle information.
+    </p>
+
+    <div class="card">
+      <strong>In short.</strong> What your family writes is encrypted on your
+      phones, and only your phones have the key. Our server passes it from one
+      phone to the next and cannot read it. There is no account, and we ask for
+      no email address or phone number. There are no ads and no tracking, and we
+      do not sell data.
+    </div>
+
+    <h2>What stays on your phones</h2>
+    <ul>
+      <li><strong>Your family’s library.</strong> Members with their names,
+        faces and birthdays, events, tasks, reminders, lists, meals, recipes,
+        routines, messages and photos are kept in an encrypted database on each
+        phone of the family. The key to it lies in the phone’s secure storage.
+        Android’s cloud backup is turned off for the app.</li>
+      <li><strong>Calendars.</strong> If you allow it and pick a calendar, the
+        app reads its events on the phone and shares them with your family,
+        encrypted like everything else. It never changes your calendar.</li>
+      <li><strong>Reminders and search.</strong> Each phone works out its own
+        reminders and searches only what is on it. Quiet hours and muted chats
+        stay on the phone they were set on.</li>
+      <li><strong>What you say, write and photograph.</strong> Sentences are
+        understood on the phone. Speech uses the phone’s own recognition and is
+        offered only where that is available; no recording is kept. Letters you
+        photograph are read on the phone with Google’s ML Kit.</li>
+      <li><strong>On-device AI.</strong> On phones that support it, and only once
+        you turn it on, Gemini Nano (through Android AICore) helps with letters,
+        long sentences and ingredients. What it reads and answers is processed
+        on the phone.</li>
+    </ul>
+
+    <h2>What passes through our server</h2>
+    <p>
+      So that all your phones show the same, changes, messages and photos are
+      sent through our server. They are end-to-end encrypted before they leave
+      the phone. A message to one person can be read only on the phones of the
+      two of you. To do its work, the server keeps:
+    </p>
+    <ul>
+      <li>a random number for each family, and the day it was last seen</li>
+      <li>the public keys of the family’s phones</li>
+      <li>the encrypted contents in their order, and the encrypted photos with
+        their size</li>
+      <li>the family’s key, encrypted for each phone and, if you made one, with
+        your recovery code; we have neither the phones’ keys nor the code</li>
+      <li>for each phone with push turned on, its push token</li>
+      <li>if your family has Plus, until when, and a hash of the purchase</li>
+    </ul>
+    <p>
+      It does not learn names, or whether something is a birthday or a shopping
+      item. While it answers a phone it sees that phone’s IP address; this is
+      held in memory for about a minute to fend off floods of requests and is not
+      written to the app server’s log.
+    </p>
+    <p>
+      We process this to provide the app you asked for (Art. 6(1)(b) GDPR) and,
+      for the protection against floods, because of our legitimate interest in a
+      server that works (Art. 6(1)(f) GDPR).
+    </p>
+
+    <h2>Google and other services</h2>
+    <ul>
+      <li><strong>Push.</strong> To wake a phone when there is something new, the
+        server sends an empty push through Google’s Firebase Cloud Messaging.
+        Google learns that a phone was woken, not why. Firebase uses an
+        identifier for the installation.</li>
+      <li><strong>ML Kit and Gemini Nano.</strong> Your pictures and texts are not
+        sent to Google. Google’s libraries can send Google technical data about
+        their own use, for example the phone’s model, the app’s version, an
+        identifier for the installation, speed and error codes. See
+        <a href="https://developers.google.com/ml-kit/android-data-disclosure">what
+        ML Kit collects</a> and <a href="https://policies.google.com/privacy">Google’s
+        privacy policy</a>.</li>
+      <li><strong>Family Plus.</strong> Google Play handles the subscription and
+        your payment details. Our server asks Google whether a purchase is valid,
+        without naming your family.</li>
+      <li><strong>Links and sharing.</strong> When you open the link of a recipe,
+        your browser visits that site. The app never opens a link by itself. What
+        you export or share goes where you send it; the export is a file that is
+        not encrypted.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Camera:</strong> to take photos, to read letters and to scan
+        the code that lets a phone into the family.</li>
+      <li><strong>Microphone:</strong> only while you say what to add or
+        write.</li>
+      <li><strong>Calendar:</strong> to read the calendars you pick.</li>
+      <li><strong>Notifications and exact alarms:</strong> for reminders and
+        messages.</li>
+    </ul>
+    <p>
+      Camera, microphone, calendar and notifications are optional. You can
+      withdraw them in Android’s settings, and the rest of the app keeps working.
+    </p>
+
+    <h2>Within the family</h2>
+    <p>
+      Everyone whose phone is in the family sees what is shared with the whole
+      family. The app leaves members, phones and the recovery code to the adults.
+      When a phone is taken out, the family’s key is changed, and that phone
+      cannot read what comes after. What it already had, it may still have.
+    </p>
+
+    <h2>Deleting your data</h2>
+    <ul>
+      <li><strong>In the app.</strong> What you delete disappears from all phones
+        of the family. Earlier encrypted versions stay on our server until the
+        family is deleted.</li>
+      <li><strong>Leaving.</strong> <em>Your family → Leave on this phone</em>
+        deletes everything the app stored on that phone. When the last phone
+        leaves, the server deletes the family with all its encrypted contents.
+        If there is a recovery code, it keeps them so that the code can bring
+        them back, unless you choose to delete everything, the code too.</li>
+      <li><strong>If you stop using it.</strong> A family that no phone has asked
+        for in 400 days is deleted from the server. Uninstalling the app deletes
+        what is on the phone, but does not tell the server; leave first if you
+        want everything gone at once.</li>
+    </ul>
+    <p>
+      Because there is no account and we cannot read anything, we cannot find
+      your family on the server for you, or restore it if every phone and the
+      recovery code are lost.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      The app is made for parents and guardians, who can let their children use
+      it as part of the family. A parent or guardian sets up the family and
+      decides which phones are in it. We learn no names or ages, of children or
+      anyone else.
+    </p>
+
+    <h2>Your rights</h2>
+    <p>
+      Under the GDPR you can ask for access to your data, its correction or
+      deletion, a restriction of its use and a copy of it, and you can object to
+      its use. In the app you can do most of this yourself: the export gives you
+      everything your family has in a readable file. You can also complain to a
+      data protection authority.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>Updates to this policy will appear on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>
+      For privacy questions about Family, email
+      <a href="mailto:playstore@serrer.de">playstore@serrer.de</a>. If you write
+      to us, we use your message only to reply and to fix the problem, and delete
+      it when it is no longer needed.
+    </p>
+
+    <footer>© 2026 Family. This policy applies to the Family app and its server.<br>
+      Responsible: Philipp Serrer · <a href="../imprint.html">Imprint / Impressum</a>
+    </footer>
+  </main>
+</body>
+</html>

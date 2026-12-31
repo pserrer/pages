@@ -13,6 +13,7 @@ Public pages served by GitHub Pages from `docs/` (deployed by
 | Nearstead — privacy policy | https://pserrer.github.io/pages/nearstead/privacy.html |
 | Stramblr — privacy policy | https://pserrer.github.io/pages/stramblr/privacy.html |
 | Atlas — privacy policy | https://pserrer.github.io/pages/atlas/privacy.html |
+| Family — privacy policy | https://pserrer.github.io/pages/family/privacy.html |
 
 The Yours, policy is rendered from `src/lib/privacy-policy.ts` in
 `pserrer/mail`, which is the binding text the app shows in Settings. When that
@@ -29,6 +30,10 @@ The Stramblr policy follows `PRIVACY.md` and the app’s data handling in
 
 The Atlas policy has the same text as `PRIVACY.md` in `pserrer/atlas` and follows
 the app’s data handling. Update `docs/atlas/privacy.html` when either changes.
+
+The Family policy follows `docs/privacy.md` and the app’s data handling in
+`pserrer/family`, whose name is still a working title. Update
+`docs/family/privacy.html` when either changes.
 
 Every policy links to the imprint in its footer; a new app is added to the list in
 `docs/imprint.html`. The Strambler homepage and the app link to it as well, so keep
